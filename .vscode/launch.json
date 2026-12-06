@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "EmployeeManagementSystemApplication",
+            "request": "launch",
+            "mainClass": "com.example.EmployeeManagementSystemApplication",
+            "projectName": "employee-management-system"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-EmployeeManagementSystemApplication<employee-management-system>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.employee_management_system.EmployeeManagementSystemApplication",
+            "projectName": "employee-management-system",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
