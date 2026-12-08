@@ -27,19 +27,19 @@ src/main/java/com/example
 ├── controller
 │   └── EmployeeController.java
 │
-├── service
-│   ├── EmployeeService.java
-│   └── EmployeeServiceImpl.java
+├── entity
+│   └── Employee.java
 │
 ├── repository
 │   └── EmployeeRepository.java
 │
-├── entity
-│   └── Employee.java
+├── service
+│   ├── EmployeeService.java
+│   └── EmployeeServiceImpl.java
 │
 ├── exception
-│   ├── ResourceNotFoundException.java
-│   └── GlobalExceptionHandler.java
+│   ├── GlobalExceptionHandler.java
+│   └── ResourceNotFoundException.java
 │
 └── EmployeeManagementSystemApplication.java
 ⚙️ Database Configuration
@@ -55,20 +55,14 @@ spring.datasource.password=your_password
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
 📌 API Endpoints
-Create Employee
-POST /api/employees
-Get All Employees
-GET /api/employees
-Get Employee By ID
-GET /api/employees/{id}
-Update Employee
-PUT /api/employees/{id}
-Delete Employee
-DELETE /api/employees/{id}
-Search Employee By Name
-GET /api/employees/search/{name}
-Get Employees By Department
-GET /api/employees/department/{department}
+Method	Endpoint	Description
+POST	/api/employees	Create Employee
+GET	/api/employees	Get All Employees
+GET	/api/employees/{id}	Get Employee By ID
+PUT	/api/employees/{id}	Update Employee
+DELETE	/api/employees/{id}	Delete Employee
+GET	/api/employees/search/{name}	Search Employee By Name
+GET	/api/employees/department/{department}	Get Employees By Department
 📮 Sample Request
 {
   "firstName": "Aanand",
@@ -77,19 +71,23 @@ GET /api/employees/department/{department}
   "department": "IT",
   "salary": 50000
 }
-▶️ How to Run
+▶️ Running the Project
+Clone Repository
 git clone https://github.com/Aanand930/employee-management-system.git
-
+Navigate to Project Directory
 cd employee-management-system
-
+Run Application
 ./mvnw spring-boot:run
+Application will start on:
+
+http://localhost:8080
 ✅ Learning Outcomes
-REST API Development
-Spring Boot Architecture
-Spring Data JPA & Hibernate
-MySQL Integration
-Exception Handling
-Validation
+REST API Development using Spring Boot
+Database Integration with MySQL
+ORM using Hibernate & Spring Data JPA
+CRUD Operations
+Validation & Exception Handling
+Layered Architecture (Controller-Service-Repository)
 Git & GitHub Version Control
 👨‍💻 Author
 Aanand Sahu
